@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "nombre": "Berserker of Destruction",
+    "tipo": "Dokkan Event",
+    "jefe": "Broly (Legendary Super Saiyan)",
+    "dificultad": "Super 2",
+    "coste": 50,
+    "fechaFin": "2026-02-15",
+    "drops": ["Medallas Broly x7", "Piedras Dragón x1"],
+    "estrategia": "Necesitas unidades con enlace 'Burning Fight' para desactivar su barrera.",
+    "imagen": "broly_icon.png"
+  },
+  {
+    "id": 102,
+    "nombre": "Scarlet Flames of the Ultimate Saiyan",
+    "tipo": "Dokkan Event",
+    "jefe": "Goku (Super Saiyan 4)",
+    "dificultad": "Super 2",
+    "coste": 50,
+    "fechaFin": "2026-02-10",
+    "drops": ["Medallas Goku SS4 x7", "SR Goku x1"],
+    "estrategia": "El jefe es inmune al aturdimiento en la fase final. Usa reducción de daño.",
+    "imagen": "goku4_icon.png"
+  },
+  {
+    "id": 103,
+    "nombre": "Fighting Legend: Goku",
+    "tipo": "Challenge",
+    "jefe": "Goku (Varias fases)",
+    "dificultad": "Legendary",
+    "coste": 0,
+    "fechaFin": "Indefinido",
+    "drops": ["Tickets Goku Legend", "Piedras Dragón x5"],
+    "estrategia": "Evento largo. Trae unidades que aumenten DEF infinitamente (stackers).",
+    "imagen": "lge_icon.png"
+  },
+  {
+    "id": 104,
+    "nombre": "Extreme Z-Battle: Cell (Perfect Form)",
+    "tipo": "EZA",
+    "jefe": "Cell",
+    "dificultad": "Z-Hard",
+    "coste": 0,
+    "fechaFin": "2026-03-01",
+    "drops": ["Medallas EZA Rainbow", "Grand Kais Tech"],
+    "estrategia": "Debilidad: Categoría 'Future Saga' y tipo INT.",
+    "imagen": "cell_eza.png"
+  },
+  {
+    "id": 105,
+    "nombre": "Pan's Secret Adventure",
+    "tipo": "Story",
+    "jefe": "Pan (GT)",
+    "dificultad": "Hard",
+    "coste": 15,
+    "fechaFin": "Domingos",
+    "drops": ["Zeni x1,000,000", "EXP Personaje masiva"],
+    "estrategia": "Evento limitado a una vez por semana. Trae equipo de 'World Tournament' para extra drop.",
+    "imagen": "pan_event.png"
+  }
+]
